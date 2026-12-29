@@ -1,0 +1,8 @@
+build/
+.gradle/
+.cxx/
+local.properties
+*.jks
+*.keystore
+*.iso
+engine/ps2_core/play/
