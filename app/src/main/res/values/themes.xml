@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.We49" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/pitch</item>
+        <item name="android:colorAccent">#2979FF</item>
+    </style>
+    <color name="pitch">#0B0C10</color>
+</resources>
